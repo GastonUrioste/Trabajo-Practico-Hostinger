@@ -69,7 +69,7 @@ img{
 }
 
 
-.
+
 
   
 
@@ -141,5 +141,12 @@ body {
     margin-bottom: 10px;
 }
 
+.Footer-list{
+    font-size: 16px;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space space-between;
+    padding: 24px;
 }
 
